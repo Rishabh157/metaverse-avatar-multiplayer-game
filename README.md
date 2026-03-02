@@ -60,3 +60,4 @@ This will compile the output to the `dist` folder.
 
 ---
 Enjoy building the Metaverse!
+# metaverse-avatar-multiplayer-game
