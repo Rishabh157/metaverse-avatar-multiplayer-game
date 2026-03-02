@@ -1,0 +1,6 @@
+export const CONFIG = {
+    APPWRITE_ENDPOINT: 'https://cloud.appwrite.io/v1',
+    APPWRITE_PROJECT_ID: 'YOUR_APPWRITE_PROJECT_ID',
+    PHOTON_APP_ID: 'YOUR_PHOTON_APP_ID',
+    PHOTON_APP_VERSION: '1.0'
+};

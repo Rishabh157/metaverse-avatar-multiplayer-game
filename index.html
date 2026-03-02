@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metaverse Avatar Multiplayer Game</title>
+    <link rel="stylesheet" href="/style.css">
+    <!-- Photon Javascript SDK -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/photon/4.1.0/Photon-Javascript_SDK.min.js"></script>
+</head>
+<body>
+    <div id="ui-layer">
+        <!-- Auth / Login UI -->
+        <div id="login-panel" class="panel">
+            <h1>Metaverse Login</h1>
+            <input type="text" id="username" placeholder="Username" />
+            <input type="email" id="email" placeholder="Email (optional)" />
+            <input type="password" id="password" placeholder="Password (optional)" />
+            <button id="btn-login">Login with Email</button>
+            <button id="btn-guest">Play as Guest</button>
+            <p id="auth-status"></p>
+        </div>
+
+        <!-- Lobby UI -->
+        <div id="lobby-panel" class="panel" style="display: none;">
+            <h1>Lobby</h1>
+            <p>Welcome, <span id="lobby-username"></span></p>
+            <div class="avatar-selection">
+                <label>Select Avatar Color: </label>
+                <input type="color" id="avatar-color" value="#ff0000" />
+            </div>
+            <button id="btn-join-room">Join Metaverse</button>
+            <p id="lobby-status"></p>
+        </div>
+        
+        <!-- Game Hudson UI -->
+        <div id="game-ui" class="panel" style="display: none; background: transparent; padding: 10px; pointer-events: none;">
+            <div id="game-stats" style="color: white; text-shadow: 1px 1px 2px black;">
+                Room: <span id="current-room"></span><br>
+                Players: <span id="player-count"></span>
+            </div>
+            <div id="chat-box" style="pointer-events: auto; margin-top: 10px; background: rgba(0,0,0,0.5); padding: 5px; border-radius: 5px; width: 300px;">
+                <div id="chat-messages" style="height: 100px; overflow-y: auto; color: white; margin-bottom: 5px;"></div>
+                <input type="text" id="chat-input" placeholder="Type a message..." style="width: 80%; pointer-events: auto;" />
+                <button id="btn-send-chat" style="pointer-events: auto;">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="application-canvas" style="display: none;"></canvas>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
